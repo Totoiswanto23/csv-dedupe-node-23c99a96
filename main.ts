@@ -2,7 +2,8 @@
 // Whole-line dedupe: one indexOf scan, one Set, first occurrence wins,
 // original order kept, CRLF normalised, header printed once.
 // Writes the main.mjs program (the judged text, 994 of max 1000 chars)
-// to /output/entry.txt. The same program is in main.mjs in this repo.
+// to /output/entry.txt. The same program is in main.mjs in this repo,
+// byte-identical, so what judges read is exactly what runs.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry = `// main.mjs — dedupe CSV rows in one pass. Whole-line comparison, so
