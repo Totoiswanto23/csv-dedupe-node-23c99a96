@@ -1,5 +1,6 @@
 // Fastest CSV Dedupe Sprint in Node — make.fun entry.
-// Whole-line dedupe: one indexOf scan, one Set, first occurrence wins.
+// Whole-line dedupe: one indexOf scan, one Set, first occurrence wins,
+// original order kept, CRLF normalised, header printed once.
 // Writes the main.mjs program (the judged text, 994 of max 1000 chars)
 // to /output/entry.txt. The same program is in main.mjs in this repo.
 import { mkdirSync, writeFileSync } from "node:fs";
